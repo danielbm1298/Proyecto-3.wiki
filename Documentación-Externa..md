@@ -206,4 +206,24 @@ Span 6:
 
 •	Visualizar relaciones de amistad con estudiantes: Se debe desplegar en pantalla las relaciones de amistad con los estudiantes.
 
+## Asignación de tareas a cada miembro del equipo.
 
+Daniel Brenes Martínez:
+
+Aaron Retana Salazar:
+
+Gerom Watson Araya:
+
+Yenson Umaña Solano:
+
+## Diagrama de Clases.
+
+## Diagrama de Componentes.
+
+## Diagrama de Secuencia.
+
+## Diagrama de Arquitectura.
+
+## Descripción de las estructuras de datos desarrolladas.
+
+## Descripción detallada de los algoritmos desarrollados.
