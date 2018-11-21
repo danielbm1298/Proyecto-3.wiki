@@ -280,6 +280,8 @@ Yenson Umaña Solano:
 
 ## Diagrama de Componentes.
 
+[Diagrama de componentes](https://www.dropbox.com/s/54illqmocherlmg/Diagrama%20de%20Componentes.png?dl=0)
+
 ## Diagrama de Secuencia.
 
 ## Diagrama de Arquitectura.
