@@ -63,3 +63,6 @@
 
 •	Visualizar relaciones de amistad con estudiantes
 
+## Distribución de historias de usuario por criticalidad.
+[Diagrama de secuencia de uso](https://www.dropbox.com/s/420f6r1tt82yik6/Diagrama%20de%20secuencia%20de%20uso%20%283%29.png?dl=0)
+
