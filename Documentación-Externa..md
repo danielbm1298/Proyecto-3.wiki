@@ -210,11 +210,71 @@ Span 6:
 
 Daniel Brenes Martínez:
 
+•	Registrarse en el sistema como estudiante: Hacer un método en la aplicación para registrar al estudiante, la información va de la aplicación al servidor que gestiona los registros.
+
+•	Calcular el ETA: Se calcula dependiendo de la distancia del viaje y se despliega en pantalla el tiempo estimado de llegada.
+
+•	Registrarse en el sistema como chofer: En la aplicación del chofer se debe crear un método para poder registrar la información del chofer al servidor.
+
+•	Indicar en el mapa donde vive el chofer: En la aplicación mostrar un mapa para que el chofer indique la ubicación, la cual debe ser guardada como coordenadas en el servidor, esto para buscar los viajes cerca.
+
+•	Agregar amigos (leer código de barras del carné): Usando la cámara se escanea el carné del estudiante y de esta manera se agregan amigos al perfil del chofer. 
+
+•	Visualizar calificación promedio de estudiantes: Se debe desplegar el promedio de calificaciones de los estudiantes que utilizan el servicio y desplegarlo en pantalla.
+
+•	Habilitar opción de carpooling (pase amigo o cualquiera): Se deben crear las opciones de que pase un amigo o cualquier otro chofer para recibir el servicio de carpooling en la aplicación del estudiante.
+
 Aaron Retana Salazar:
+
+•	Leer el código de barras del carné del estudiante: Construir un método en la aplicación donde se utilice la cámara para escanear el código de barras del carné del estudiante.
+
+•	Leer el código de barras del carné del chofer: Construir un método en la aplicación donde se utilice la cámara para escanear el código de barras del carné del chofer.
+
+•	Mostrar la ruta de viaje para el conductor: Mostrar en el mapa la ruta que debe hacer el conductor y en qué puntos debe recoger a los estudiantes.
+
+•	Escoger viaje sin desvíos: Se debe crear una opción para hacer un viaje sin desvíos, donde se recogen estudiantes que estén cerca o de camino a la sede central y cerca o de camino de la casa del chofer.
+
+•	Crear un mapa con 30 posibles destinos, uno la sede central: En el servidor se deben crear 30 puntos en el mapa que sean destinos para el chofer, uno de estos debe ser la sede central el cual es el destino principal.
+
+•	Registrarse con el perfil de LinkedIn: Crear una opción en la aplicación del chofer donde se pueda registrar su perfil con su perfil de LinkedIn.
+
+•	Mostrar en tiempo real el desplazamiento del vehículo: Se debe mostrar un mapa con el desplazamiento del vehículo en tiempo real. 
 
 Gerom Watson Araya:
 
+•	Gestionar mapa del prototipo: El servidor debe de crear el mapa que se muestra en las aplicaciones tanto del estudiante y del chofer.
+
+•	Gestionar usuarios (registro de estudiantes y choferes): El servidor debe hacer el trabajo de registrar y guardar la información de los estudiantes y los choferes y mandan esta información cuando se pida. 
+
+•	Gestionar rutas (calcular ruta más corta en las dos modalidades): Se usa un algoritmo para encontrar el camino más corto entre los puntos y de esta manera enviar las rutas a las aplicaciones.
+
+•	Top 5 (5 estudiantes con vehículos con más viajes realizados): Se deben utilizar los registros del servidor para tener los 5 choferes que más viajes han realizado y mostrarlos en pantalla.
+
+•	Mostrar el tiempo de espera restante: En la aplicación se debe desplegar el tiempo estimado de espera, este se calcula en el servidor dependiendo de la distancia.
+
+•	Aleatoriamente determinar destinos con vías de comunicación entre sí: En el servidor se debe buscar vías de comunicación entre los destinos escogidos aleatoriamente y conectarlas, deben desplegarse en pantalla los destinos con sus respectivas vías de comunicación.
+
+•	Visualizar calificación promedio de choferes: Se debe desplegar la calificación promedio del chofer en pantalla, esta se recopila del servidor donde están todas las calificaciones y se hace un promedio.
+
+•	Asignar aleatoriamente distancias entre destinos, asignando valores de 1 a 10 segundos: De los 30 destinos que se encuentran en el grafo se debe dar una distancia aleatoria de 1 a 10 segundos entre sí, para estimar el ETA.
+
 Yenson Umaña Solano:
+
+•	Indicar en el mapa donde vive el estudiante: En la aplicación mostrar un mapa para que el estudiante indique la ubicación, la cual debe ser guardada como coordenadas en el servidor.
+
+•	Mostrar el desplazamiento del conductor asignado: En la aplicación del estudiante crear una animación en tiempo real con el mapa, donde se vea el desplazamiento del conductor en el momento que se acepta el viaje.
+
+•	Calificar a los estudiantes: Se debe mostrar una pantalla donde se pueda calificar al estudiante para recopilar esta información para hacer una calificación promedio.
+
+•	Registrarse con el perfil de Facebook: Se debe crear un método con la opción de registrarse con el perfil de Facebook, en la aplicación.
+
+•	Indicar la cantidad de espacios en el vehículo: Se debe preguntar en la aplicación del chofer, con cuantos espacios cuenta para que de esta manera se pueda habilitar el servicio a los estudiantes que lo ocupen.
+
+•	Escoger viaje de amigos: Se da la opción en pantalla de hacer un viaje con amigos, esto da la ubicación de los amigos antes agregados para pasar por ellos al destino asignado.
+
+•	Visualizar relaciones de amistad con choferes: Se debe desplegar en pantalla las relaciones de amistad con los choferes.
+
+•	Visualizar relaciones de amistad con estudiantes: Se debe desplegar en pantalla las relaciones de amistad con los estudiantes.
 
 ## Diagrama de Clases.
 
