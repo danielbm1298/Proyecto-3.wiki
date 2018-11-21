@@ -288,6 +288,12 @@ Yenson Umaña Solano:
 
 ## Diagrama de Arquitectura.
 
+[Diagrama de arquitectura](https://www.dropbox.com/s/ieu7t8dmc6wyk0k/Diagrama%20de%20Arquitectura.png?dl=0)
+
 ## Descripción de las estructuras de datos desarrolladas.
 
+
+
 ## Descripción detallada de los algoritmos desarrollados.
+
+
