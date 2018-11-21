@@ -284,6 +284,8 @@ Yenson Umaña Solano:
 
 ## Diagrama de Secuencia.
 
+[Diagrama de secuencia](https://www.dropbox.com/s/zusm5r7dp5idenh/Diagrama%20de%20secuencia.png?dl=0)
+
 ## Diagrama de Arquitectura.
 
 ## Descripción de las estructuras de datos desarrolladas.
