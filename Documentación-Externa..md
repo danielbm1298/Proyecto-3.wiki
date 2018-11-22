@@ -1,4 +1,8 @@
 ## Descripción del Problema.
+
+El contexto del problema se encuentra en que una universidad tecnológica quiere implementar un sistema de carpooling para contribuir con la solución del problema de disponibilidad de espacios de parqueo en la sede central. Para solucionar esto se hace un proyecto para crear una aplicación mobile que da un servicio de carpooling entre estudiantes, para esto se pide la ayuda de 4 desarrolladores para la creación de dicha aplicación.
+Se debe crear una aplicación para el estudiante y el chófer, además de un servidor. La aplicación del estudiante tiene una interfaz para hacer el pedido de un carpool, en esta se puede registrar el estudiante mediante su perfil de Facebook, a continuación, se debe poner la ubicación en donde está el estudiante y esto se revisa cada vez que se utiliza la aplicación, para asegurar que esta es la ubicación. Al finalizar esto se busca un conductor para el estudiante. La aplicación del chófer consiste en aceptar viajes para recoger a los estudiantes que estén de camino al destino principal que es la sede central de la universidad, el chófer decide si hacer un viaje con amigos o con cualquiera, al hacer un viaje con amigos se da la ubicación de los amigos antes agregados escaneando el código de barras del carné, si es un viaje con cualquiera se dan las ubicaciones de los estudiantes que puedan viajar. El servidor se encarga de la lógica de las aplicaciones, se encarga de gestionar los registros y los mapas de las aplicaciones así como las rutas que despliega en la interfaz de cada una de las aplicaciones. 
+
 ## Lista de features e historias de usuario identificados de la especificación.
 
 •	Registrarse en el sistema como estudiante.
