@@ -296,9 +296,9 @@ Yenson Umaña Solano:
 
 ## Descripción de las estructuras de datos desarrolladas.
 
-Grafos:
+Grafos:Para este proyecto se utilizaron grafos para el funcionamiento principal de la aplicación. Primero se crean los verices de los grafos que en este caso seria cada punto que esta en el mapa.Cada uno de estos puntos es creado con su propio nombre para poder ubicarlo facilmente. Una vez creadas los vertices se crean las aristas que se conectan con cada uno de los vertices.El peso de cada una de las aristas es asignada aleatoriamente con un numero del 1 al 10
 
-Listas:
+Listas:Las listas se utilizan para distintas aplicaciones en el proyecto.Cuando se aplica el algoritmo de Dijkstra el recorrido de los vertices se guarda en una lista para luego mostrarla o enviarla.Tambien se utilizan listas para el manejo de amigos en cada conductor y estudiante.
 
 ## Descripción detallada de los algoritmos desarrollados.
 
