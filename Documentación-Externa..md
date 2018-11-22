@@ -292,8 +292,21 @@ Yenson Umaña Solano:
 
 ## Descripción de las estructuras de datos desarrolladas.
 
+Grafos:
 
+Listas:
 
 ## Descripción detallada de los algoritmos desarrollados.
 
+Que pase un amigo:
+
+Que pase cualquiera:
+
+Viaje sin desvíos:
+
+Viaje con amigos:
+
+Reverse:
+
+Dijkstra:
 
