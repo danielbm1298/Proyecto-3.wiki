@@ -314,3 +314,4 @@ Reverse:
 
 Dijkstra:
 
+Selectionsort:
