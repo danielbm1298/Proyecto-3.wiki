@@ -302,7 +302,7 @@ Listas:
 
 ## Descripción detallada de los algoritmos desarrollados.
 
-Que pase un amigo:
+Que pase un amigo:Para este algoritmo se utitliza principalmente el algoritmo de Dijkstra.A la función se le ingresa el coductor que se le va a aplicar el algoritmo y tambien un objeto tipo Dijkstra que anteriormente se crea para el funcionamiento general de la logica de la aplicación. Con el conductor ingresado el algoritmo tomara la lista de amigos del este y buscara un estudiante para poder pasar por el.Una vez selecccionado el estudiante se le aplicara el algoritmo de Dijkstra desde el punto donde esta el conductor hasta donde esta el estudiante seleccionado. Luego se aplica otra vez el algoritmo de Dijkstra para determinar el camino mas corto desde donde esta el estudiante hasta la sede central del Tecnologico. Una vez que se tengan los dos caminos se uniran en una sola lista para determinar el camino completo a seguir para el conductor. 
 
 Que pase cualquiera:
 
