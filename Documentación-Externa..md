@@ -310,8 +310,8 @@ Viaje sin desvíos:
 
 Viaje con amigos:
 
-Reverse:
+Reverse:Algoritmo que le da vuelta a una Linked List
 
 Dijkstra:
 
-Selectionsort:
+Selectionsort:Este algoritmo es uttilizado para que se ordene la lista de conductores respecto a la cantidad de viajes que ha realizado cada uno para luego mostrar el top 5 de estos
