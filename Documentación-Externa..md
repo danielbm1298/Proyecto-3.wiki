@@ -308,12 +308,12 @@ Que pase un amigo:Para este algoritmo se utiliza principalmente el algoritmo de 
 
 Que pase cualquiera: Algoritmo que elige a un chofer al azar y que este cerca del estudiante para que pase por el para llegar al destino.
 
-Viaje sin desvíos: Algoritmo que elige a estudiantes al azar cerca del chofer y de camino al destino, se utiliza Dijkstra para elegir cual es el camino mas corto y los estudiantes mas cerca al chofer.
+Viaje sin desvíos: Algoritmo que elige a estudiantes al azar cerca del chofer y de camino al destino, se utiliza Dijkstra para elegir cual es el camino mas corto y los estudiantes mas cerca al chofer y al final muestra el estudiante con el que el chofer realizó el viaje.
 
-Viaje con amigos: Algoritmo que elige a los amigos antes agregados y da las ubicaciones de los mismo, se utiliza Dijkstra para saber cual es el camino mas corto para llegar a los diferentes destinos y al destino ultimo el cual es la sede central.
+Viaje con amigos: Algoritmo que elige a los amigos antes agregados y da las ubicaciones de los mismo, se utiliza Dijkstra para saber cual es el camino mas corto para llegar a los diferentes destinos de los amigos agregados y luego al destino ultimo el cual es la sede central.Los dos caminos se juntan y se envian como solo uno, cuando se llega a la primera parada se informa en la lista.
 
 Reverse:Algoritmo que le da vuelta a una Linked List
 
-Dijkstra: Algoritmo que elige el camino mas corto de un punto a otro.
+Dijkstra: Algoritmo que elige el camino mas corto de un punto a otro revisando todos los caminos y eligiendo el que sume menos peso entre todos sus aristas.
 
 Selectionsort:Este algoritmo es uttilizado para que se ordene la lista de conductores respecto a la cantidad de viajes que ha realizado cada uno para luego mostrar el top 5 de estos
